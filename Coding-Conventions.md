@@ -34,13 +34,6 @@
 ### 🐱‍💻 Issue Convention
 * issue 템플릿 사용
 ```
----
-- name : 개발자 이름
-- about : 이슈에 대한 목적 작성
-- label : 라벨명 작성
-
----
-
 ## Description
 <!-- 이슈 내용 상세 -- >
 
